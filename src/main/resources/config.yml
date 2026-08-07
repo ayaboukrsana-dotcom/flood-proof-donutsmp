@@ -1,0 +1,12 @@
+# Tiempo en segundos antes de eliminar el agua/lava colocada en superficie
+timer-seconds: 20
+
+# Detección de superficie:
+# Usar acceso a cielo (true) o solo altura mínima (false)
+use-sky-access: true
+
+# Altura mínima Y para considerar superficie (solo si use-sky-access es false)
+min-surface-y: 62
+
+# Mundos donde el plugin funciona (dejar vacío para todos)
+worlds: []

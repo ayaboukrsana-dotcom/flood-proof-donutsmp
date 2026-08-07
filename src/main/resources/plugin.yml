@@ -1,0 +1,6 @@
+name: DonutFloodGuard
+version: ${project.version}
+main: com.donutsmp.floodguard.FloodGuardPlugin
+api-version: 1.20
+description: Desaparece agua y lava en superficie después de X segundos
+author: DonutSMP
