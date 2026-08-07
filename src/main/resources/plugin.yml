@@ -2,5 +2,5 @@ name: DonutFloodGuard
 version: ${project.version}
 main: com.donutsmp.floodguard.FloodGuardPlugin
 api-version: 1.20
-description: Desaparece agua y lava en superficie después de X segundos
+description: Protege la superficie de DonutSMP eliminando automáticamente agua y lava colocadas por jugadores tras unos segundos, para evitar inundaciones y preserving el paisaje.
 author: DonutSMP
